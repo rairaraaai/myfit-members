@@ -177,6 +177,7 @@
   .cal-grid .day.lesson{ background:var(--teal-pale); font-weight:700; color:var(--teal-deep); }
   .cal-grid .day.limit{ background:var(--clay-pale); font-weight:900; color:var(--clay); }
   .cal-grid .day.meetup{ background:#EFE6F7; font-weight:700; color:#7B5EA7; }
+  .cal-grid .day.off{ background:#EEF0F3; color:#8A939E; }
   .cal-grid .day.lesson.limit{ background:var(--teal-pale); color:var(--teal-deep); font-weight:900; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px; }
   .cal-legend{ display:flex; gap:14px; margin-top:12px; font-size:11.5px; color:var(--ink-soft); }
   .cal-legend span{ display:flex; align-items:center; gap:5px; }
@@ -298,7 +299,7 @@
     </div>
     <div class="notice">
       <div class="dot">!</div>
-      <p><b>11月のライブレッスン</b>は 11/5(木)8:30〜、11/11(水)8:30〜、11/17(火)<b>8:00〜</b>、11/26(木)<b>8:00〜</b> の4回!11/17と11/26は30分早いスタートなので気をつけてね。アーカイブは<b>配信から2週間</b>(11/5の有酸素の回は<b>1ヶ月</b>)視聴できます。</p>
+      <p><b>12月のライブレッスン</b>は 12/2(水)<b>12:30〜</b>、12/14(月)<b>14:00〜</b>、12/17(木)8:30〜、12/22(火)8:30〜 の4回!12/2と12/14はいつもと時間が違うので気をつけてね。zoomレッスンは12/12(土)9:00〜。アーカイブは<b>配信から2週間</b>(12/2の有酸素の回は<b>1ヶ月</b>)視聴できます。最終週は<b>年末年始おやすみ</b>。かわりに動画をシェアするね。</p>
     </div>
 
     <div class="section-label"><span>カテゴリ</span></div>
@@ -331,7 +332,7 @@
     <div class="cal-card">
       <div class="cal-head">
         <button onclick="changeMonth(-1)">‹</button>
-        <div class="cal-month" id="calMonthLabel">2026年 11月</div>
+        <div class="cal-month" id="calMonthLabel">2026年 12月</div>
         <button onclick="changeMonth(1)">›</button>
       </div>
       <div class="cal-grid" id="calGrid"></div>
@@ -339,55 +340,18 @@
         <span><i class="dotlg" style="background:var(--teal-pale)"></i>ライブレッスン</span>
         <span><b style="text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:2px; color:var(--clay);">期限</b>アーカイブ期限</span>
         <span><i class="dotlg" style="background:#EFE6F7"></i>オフ会</span>
+        <span><i class="dotlg" style="background:#EEF0F3"></i>おやすみ</span>
       </div>
     </div>
 
     <div class="section-label"><span>今後の予定</span></div>
     <div class="lesson-item">
-      <div class="date-chip"><div class="d">5</div><div class="m">NOV</div></div>
-      <div class="info"><b>ライブレッスン・有酸素運動</b><span>木曜 8:30〜8:50・有酸素の回なのでアーカイブは1ヶ月(12/5まで)見られます</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">6</div><div class="m">NOV</div></div>
-      <div class="info"><b>アーカイブ視聴期限</b><span>10/23回の視聴期限です</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">9</div><div class="m">NOV</div></div>
-      <div class="info"><b>アーカイブ視聴期限</b><span>10/26回の視聴期限です</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip"><div class="d">11</div><div class="m">NOV</div></div>
-      <div class="info"><b>ライブレッスン・背中スッキリトレーニング</b><span>水曜 8:30〜8:50・アーカイブは11/25まで見られます</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">13</div><div class="m">NOV</div></div>
-      <div class="info"><b>アーカイブ視聴期限</b><span>10/10 zoomレッスンの視聴期限です</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip"><div class="d">14</div><div class="m">NOV</div></div>
-      <div class="info">
-        <b>zoomレッスン</b><span>土曜 9:00〜10:00・途中入退場自由！</span>
-        <div style="margin-top:8px;">
-          <a href="https://us06web.zoom.us/j/81309607507?pwd=eTMHF0H7UKD0MNvlasaNjmmZkipvOn.1" target="_blank" rel="noopener" class="try-btn" style="text-decoration:none; display:inline-block;">Zoomに参加する</a>
-          <div style="font-size:11px; color:var(--ink-soft); margin-top:6px;">ID:813 0960 7507 / パスコード:1114</div>
-        </div>
-      </div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip"><div class="d">17</div><div class="m">NOV</div></div>
-      <div class="info"><b>ライブレッスン・ヒップアップトレーニング</b><span>火曜 <b>8:00〜8:20</b>・いつもより30分早いスタートです</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">25</div><div class="m">NOV</div></div>
-      <div class="info"><b>アーカイブ視聴期限</b><span>11/11回の視聴期限です</span></div>
-    </div>
-    <div class="lesson-item">
-      <div class="date-chip"><div class="d">26</div><div class="m">NOV</div></div>
-      <div class="info"><b>ライブレッスン・全身ストレッチ</b><span>木曜 <b>8:00〜8:20</b>・いつもより30分早いスタートです</span></div>
-    </div>
-    <div class="lesson-item">
       <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">1</div><div class="m">DEC</div></div>
       <div class="info"><b>アーカイブ視聴期限</b><span>11/17回の視聴期限です</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip"><div class="d">2</div><div class="m">DEC</div></div>
+      <div class="info"><b>ライブレッスン・有酸素運動</b><span>水曜 <strong style="color:var(--clay);">12:30〜12:50</strong>・お昼のスタートです。有酸素の回なのでアーカイブは1ヶ月(1/2まで)見られます</span></div>
     </div>
     <div class="lesson-item">
       <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">5</div><div class="m">DEC</div></div>
@@ -398,8 +362,54 @@
       <div class="info"><b>アーカイブ視聴期限</b><span>11/26回の視聴期限です</span></div>
     </div>
     <div class="lesson-item">
+      <div class="date-chip"><div class="d">12</div><div class="m">DEC</div></div>
+      <div class="info">
+        <b>zoomレッスン</b><span>土曜 9:00〜10:00・途中入退場自由！アーカイブは1/8まで見られます</span>
+        <div style="margin-top:8px;">
+          <a href="https://us06web.zoom.us/j/88499841044?pwd=acDjQfoqN9DKt0FoEY1DmWMrorarIU.1" target="_blank" rel="noopener" class="try-btn" style="text-decoration:none; display:inline-block;">Zoomに参加する</a>
+          <div style="font-size:11px; color:var(--ink-soft); margin-top:6px;">ID:884 9984 1044 / パスコード:1212</div>
+        </div>
+      </div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip"><div class="d">14</div><div class="m">DEC</div></div>
+      <div class="info"><b>ライブレッスン</b><span>月曜 <strong style="color:var(--clay);">14:00〜14:20</strong>・午後のスタートです。アーカイブは12/28まで見られます</span></div>
+    </div>
+    <div class="lesson-item">
       <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">14</div><div class="m">DEC</div></div>
       <div class="info"><b>アーカイブ視聴期限</b><span>11/14 zoomレッスンの視聴期限です</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip"><div class="d">17</div><div class="m">DEC</div></div>
+      <div class="info"><b>ライブレッスン</b><span>木曜 8:30〜8:50・アーカイブは12/31まで見られます</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip"><div class="d">22</div><div class="m">DEC</div></div>
+      <div class="info"><b>ライブレッスン</b><span>火曜 8:30〜8:50・アーカイブは1/5まで見られます</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip" style="background:#EEF0F3; color:#8A939E;"><div class="d">28〜</div><div class="m">DEC</div></div>
+      <div class="info"><b>年末年始おやすみ</b><span>最終週はライブレッスンおやすみ。かわりに動画をシェアするね</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">28</div><div class="m">DEC</div></div>
+      <div class="info"><b>アーカイブ視聴期限</b><span>12/14回の視聴期限です</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">31</div><div class="m">DEC</div></div>
+      <div class="info"><b>アーカイブ視聴期限</b><span>12/17回の視聴期限です</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">2</div><div class="m">JAN</div></div>
+      <div class="info"><b>アーカイブ視聴期限</b><span>12/2 有酸素の回の視聴期限です</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">5</div><div class="m">JAN</div></div>
+      <div class="info"><b>アーカイブ視聴期限</b><span>12/22回の視聴期限です</span></div>
+    </div>
+    <div class="lesson-item">
+      <div class="date-chip" style="background:var(--clay-pale); color:var(--clay);"><div class="d">8</div><div class="m">JAN</div></div>
+      <div class="info"><b>アーカイブ視聴期限</b><span>12/12 zoomレッスンの視聴期限です</span></div>
     </div>
   </section>
 
@@ -484,7 +494,7 @@ const ZOOM_TOTAL = {
 };
 
 let currentCat = '全身';
-let calYear = 2026, calMonth = 10; // 0-indexed month => November=10
+let calYear = 2026, calMonth = 11; // 0-indexed month => December=11
 // 年月日ごとのイベント一覧(複数日程・複数月をまたぐ予定に対応)
 const CAL_EVENTS = [
   // ---- 2026年8月(過去の記録として残す) ----
@@ -532,6 +542,21 @@ const CAL_EVENTS = [
   {y:2026, m:11, d:5,  type:'limit'},  // 11/5 有酸素の回のアーカイブ期限(1ヶ月)
   {y:2026, m:11, d:10, type:'limit'},  // 11/26回のアーカイブ期限
   {y:2026, m:11, d:14, type:'limit'},  // 11/14 zoomレッスンのアーカイブ期限(今回は1ヶ月)
+  // ---- 2026年12月 ----
+  {y:2026, m:11, d:2,  type:'lesson'}, // 12/2 ライブレッスン(有酸素・12:30開始)
+  {y:2026, m:11, d:12, type:'lesson'}, // 12/12 zoomレッスン
+  {y:2026, m:11, d:14, type:'lesson'}, // 12/14 ライブレッスン(14:00開始)
+  {y:2026, m:11, d:17, type:'lesson'}, // 12/17 ライブレッスン
+  {y:2026, m:11, d:22, type:'lesson'}, // 12/22 ライブレッスン
+  {y:2026, m:11, d:28, type:'off'},    // 12/28〜31 年末年始おやすみ
+  {y:2026, m:11, d:29, type:'off'},
+  {y:2026, m:11, d:30, type:'off'},
+  {y:2026, m:11, d:31, type:'off'},
+  {y:2026, m:11, d:28, type:'limit'},  // 12/14回のアーカイブ期限
+  {y:2026, m:11, d:31, type:'limit'},  // 12/17回のアーカイブ期限
+  {y:2027, m:0,  d:2,  type:'limit'},  // 12/2 有酸素の回のアーカイブ期限(1ヶ月)
+  {y:2027, m:0,  d:5,  type:'limit'},  // 12/22回のアーカイブ期限
+  {y:2027, m:0,  d:8,  type:'limit'},  // 12/12 zoomレッスンのアーカイブ期限(次回zoomの前日)
 ];
 
 function go(tab){
